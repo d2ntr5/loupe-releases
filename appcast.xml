@@ -3,10 +3,10 @@
   <channel>
     <title>Loupe</title>
     <item>
-      <title>Loupe 1.13.0</title>
-      <pubDate>Fri, 27 Nov 2026 10:41:25 GMT</pubDate>
-      <sparkle:version>220</sparkle:version>
-      <sparkle:shortVersionString>1.13.0</sparkle:shortVersionString>
+      <title>Loupe 1.14.0</title>
+      <pubDate>Sat, 12 Dec 2026 19:02:57 GMT</pubDate>
+      <sparkle:version>239</sparkle:version>
+      <sparkle:shortVersionString>1.14.0</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
       <description><![CDATA[<style>
 .installed-note { display: none; }
@@ -16,8 +16,18 @@
 .tag { font-size: 11px; font-weight: 600; color: #fff; background: #B45309; border-radius: 4px; padding: 1px 5px; }
 small { color: #8E8E93; font-weight: 400; }
 </style>
+<section data-sparkle-version="239">
+<h3>v1.14.0 <span class="tag">설치할 버전</span> <small>2026. 12. 13.</small></h3>
+<ul>
+<li>자르기 화면을 열면 처음 자를 영역이 이미지 전체(전에는 가운데 80% × 72%). 비율을 고르면 그 비율로 가장 크게</li>
+<li>자르기 화면의 *자르기* 단추(<code>Return</code>)를 누르면 자르기 화면을 닫고 바로 저장으로 넘어감</li>
+<li>설정 › 보기 › 파일에 「자르기 · 회전 저장」(매번 묻기 · 원본에 저장 · 새 파일로 저장)을 둠. 묻기가 아니면 자르기 단추와 편집 막대의 저장 단추가 묻지 않고 그대로 저장. 압축 파일 안 이미지는 늘 새 파일로</li>
+<li>설정 › 정보의 저작권 표시를 「© 2026 d2ntr5」로 (앱 공통 표준)</li>
+</ul>
+<p class="installed-note">v1.14.0 (지금 버전) 이전 내용은 보여 주지 않습니다.</p>
+</section>
 <section data-sparkle-version="220">
-<h3>v1.13.0 <span class="tag">설치할 버전</span> <small>2026. 11. 27.</small></h3>
+<h3>v1.13.0 <small>2026. 11. 27.</small></h3>
 <ul>
 <li>탐색 창 상태 막대를 나눔: <b>왼쪽은 이 폴더</b>(고른 이미지 위치 「4 / 120」을 오른쪽에서 왼쪽 맨 앞으로 옮김 · 이미지 · 폴더 · 압축 파일 · 크기), <b>오른쪽은 하위 폴더 포함 합계</b>(이미지 · 폴더 · 압축 파일 · 크기). 하위 폴더는 바탕에서 세고 다 센 뒤 보이며, 그동안 「세는 중…」. 큰 폴더 · NAS 에서도 목록 · 퀵뷰가 멈추지 않고, 다른 폴더로 가면 세기를 멈춤. 하위 폴더가 없으면 오른쪽은 비움, 읽지 못한 폴더는 개수로 알림</li>
 </ul>
@@ -679,7 +689,7 @@ small { color: #8E8E93; font-weight: 400; }
 </ul>
 <p class="installed-note">v1.0.0 (지금 버전) 이전 내용은 보여 주지 않습니다.</p>
 </section>]]></description>
-      <enclosure url="https://raw.githubusercontent.com/d2ntr5/loupe-releases/main/releases/Loupe-1.13.0.zip" length="5479705" type="application/octet-stream" sparkle:edSignature="eN5A1UG/36RbhAhXMDn9INme1rA315iTC1+jv3/pk2dF1ktttv9g2YR/QuOnW+HnHZLsXJw8bajfIDAePY8PAg=="/>
+      <enclosure url="https://raw.githubusercontent.com/d2ntr5/loupe-releases/main/releases/Loupe-1.14.0.zip" length="5496953" type="application/octet-stream" sparkle:edSignature="xiZLDbJq2okztC/93pv5QrGdJQO1v6kE1Dnjdar7UX3T4CTpyjeczedlPX+fp/IJWwXUUCU4Ah7HHvVVSFruDA=="/>
     </item>
   </channel>
 </rss>
