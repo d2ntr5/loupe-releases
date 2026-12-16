@@ -3,10 +3,10 @@
   <channel>
     <title>Loupe</title>
     <item>
-      <title>Loupe 1.14.1</title>
-      <pubDate>Sat, 12 Dec 2026 19:44:53 GMT</pubDate>
-      <sparkle:version>242</sparkle:version>
-      <sparkle:shortVersionString>1.14.1</sparkle:shortVersionString>
+      <title>Loupe 1.14.2</title>
+      <pubDate>Wed, 16 Dec 2026 19:57:21 GMT</pubDate>
+      <sparkle:version>245</sparkle:version>
+      <sparkle:shortVersionString>1.14.2</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
       <description><![CDATA[<style>
 .installed-note { display: none; }
@@ -16,8 +16,15 @@
 .tag { font-size: 11px; font-weight: 600; color: #fff; background: #B45309; border-radius: 4px; padding: 1px 5px; }
 small { color: #8E8E93; font-weight: 400; }
 </style>
+<section data-sparkle-version="245">
+<h3>v1.14.2 <span class="tag">설치할 버전</span> <small>2026. 12. 17.</small></h3>
+<ul>
+<li>자르기 영역을 줄이지 않고 *자르기*(<code>Return</code>)를 눌러도 자르기 창(뷰어 창)을 닫음. 저장할 것이 없으므로 파일은 그대로. 1.14.1은 자르기 화면만 내리고 창은 남겼음</li>
+</ul>
+<p class="installed-note">v1.14.2 (지금 버전) 이전 내용은 보여 주지 않습니다.</p>
+</section>
 <section data-sparkle-version="242">
-<h3>v1.14.1 <span class="tag">설치할 버전</span> <small>2026. 12. 13.</small></h3>
+<h3>v1.14.1 <small>2026. 12. 13.</small></h3>
 <ul>
 <li>자르기 화면의 *자르기* 단추(<code>Return</code>)로 저장하면, 저장이 끝난 뒤 자르기 창(뷰어 창)을 닫고 목록으로 돌아감. 1.14.0은 자르기 화면만 내리고 창은 그대로 두었음. 저장에 실패하면 창을 닫지 않음</li>
 </ul>
@@ -696,7 +703,7 @@ small { color: #8E8E93; font-weight: 400; }
 </ul>
 <p class="installed-note">v1.0.0 (지금 버전) 이전 내용은 보여 주지 않습니다.</p>
 </section>]]></description>
-      <enclosure url="https://raw.githubusercontent.com/d2ntr5/loupe-releases/main/releases/Loupe-1.14.1.zip" length="5498370" type="application/octet-stream" sparkle:edSignature="XyWdhWZjl1rcCBs0nwuMGOioyILRZ6leurMzPGrjmNZfQF0UmShe6PHQ8Ua1TjTs3+aJVD1r8zQA7ZnXRHduAA=="/>
+      <enclosure url="https://raw.githubusercontent.com/d2ntr5/loupe-releases/main/releases/Loupe-1.14.2.zip" length="5500059" type="application/octet-stream" sparkle:edSignature="6P1d6ORE3g2sE/61nfGOj6KFkXJxjKIsJaAKsUJ333+beFxVXpTuyF63ne5smNYAj+vwNQ6ptxgn7czkX/brAg=="/>
     </item>
   </channel>
 </rss>
